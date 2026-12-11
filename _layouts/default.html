@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">RSE<span>/</span>ROADMAP</a>
+      <nav>
+        <a href="{{ '/docs/roadmap' | relative_url }}">Roadmap</a>
+        <a href="{{ '/docs/weekly-checklist' | relative_url }}">Checklist</a>
+        <a href="{{ '/projects/climate-health-demo' | relative_url }}">Flagship project</a>
+        <a href="{{ '/docs/platform-architecture' | relative_url }}">Architecture</a>
+        <a href="{{ '/resources/' | relative_url }}">Resources</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap content">{{ content }}</main>
+  <footer class="site-footer"><div class="wrap">A practical learning plan · Built around reproducibility, sound research practice, and open infrastructure.</div></footer>
+</body>
+</html>
