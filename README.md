@@ -8,7 +8,7 @@ This repository is both a learning plan and the specification for a flagship por
 
 ## Start here
 
-- **[Open the roadmap website](https://riancintiyo.github.io/research-software-engineer-road-map/)** — available after GitHub Pages deployment succeeds.
+- **[Open the live roadmap website](https://riancintiyo.github.io/research-software-engineer-road-map/)** — after enabling GitHub Pages with GitHub Actions (Settings → Pages).
 - [14-week plan](docs/roadmap.md)
 - [Weekly checklist](docs/weekly-checklist.md)
 - [Phase guides](phases/)
