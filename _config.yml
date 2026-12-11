@@ -1,0 +1,10 @@
+title: RSE Career Roadmap
+description: A 14-week path from software engineering to research software engineering and AI-powered scientific infrastructure.
+theme: minima
+markdown: kramdown
+header_pages:
+  - docs/roadmap.md
+  - docs/weekly-checklist.md
+  - projects/climate-health-demo.md
+  - docs/platform-architecture.md
+  - docs/career-strategy.md
